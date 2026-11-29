@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="lab2-architektura" name="Architektura sklepu">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#4C78A8;fontSize=18;fontStyle=1;fontFamily=Times New Roman;" value="Klient" vertex="1">
+          <mxGeometry height="80" width="150" x="45" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F8FC;strokeColor=#4C78A8;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;fontFamily=Times New Roman;" value="GŁÓWNA APLIKACJA — DJANGO OSCAR (jeden monolit modułowy)" vertex="1">
+          <mxGeometry height="570" width="590" x="260" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#4C78A8;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Product / Catalogue&#xa;produkty, kategorie, ceny" vertex="1">
+          <mxGeometry height="75" width="235" x="300" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="cart" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#4C78A8;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Cart / Checkout&#xa;koszyk i składanie zamówienia" vertex="1">
+          <mxGeometry height="75" width="235" x="300" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="order" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#4C78A8;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Order&#xa;zamówienia i ich statusy" vertex="1">
+          <mxGeometry height="75" width="235" x="300" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#4C78A8;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Customer&#xa;konta, profile, adresy" vertex="1">
+          <mxGeometry height="75" width="235" x="575" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#4C78A8;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Delivery / Returns&#xa;dostawa i zwroty" vertex="1">
+          <mxGeometry height="75" width="235" x="575" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="maindb" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontFamily=Times New Roman;fontStyle=1" value="Wspólna baza danych Oscara&#xa;własność głównej aplikacji" vertex="1">
+          <mxGeometry height="95" width="250" x="435" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="inventory" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2F0D9;strokeColor=#70AD47;strokeWidth=2;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Inventory Service&#xa;stany i rezerwacje&#xa;własna baza" vertex="1">
+          <mxGeometry height="115" width="230" x="960" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="invdb" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#F4F9EF;strokeColor=#70AD47;fontSize=13;fontFamily=Times New Roman;fontStyle=1" value="Baza magazynu" vertex="1">
+          <mxGeometry height="75" width="175" x="1275" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C65911;strokeWidth=2;fontSize=14;fontFamily=Times New Roman;fontStyle=1" value="Payment Service&#xa;autoryzacja i wynik płatności&#xa;własny rejestr płatności" vertex="1">
+          <mxGeometry height="115" width="230" x="960" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="paydb" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#FDF3ED;strokeColor=#C65911;fontSize=13;fontFamily=Times New Roman;fontStyle=1" value="Rejestr płatności" vertex="1">
+          <mxGeometry height="75" width="175" x="1275" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C65911;fontSize=13;fontFamily=Times New Roman;fontStyle=1" value="Operator płatności" vertex="1">
+          <mxGeometry height="55" width="175" x="1275" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="queue" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4DFEC;strokeColor=#8064A2;fontSize=14;fontStyle=1;fontFamily=Times New Roman;" value="Kolejka zdarzeń&#xa;OrderCreated" vertex="1">
+          <mxGeometry height="75" width="230" x="960" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="fulfill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F3F3;strokeColor=#7F8C8D;fontSize=13;fontFamily=Times New Roman;fontStyle=1" value="Realizacja / kurier" vertex="1">
+          <mxGeometry height="55" width="175" x="1275" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="email" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F3F3;strokeColor=#7F8C8D;fontSize=13;fontFamily=Times New Roman;fontStyle=1" value="Wysyłka e-maila" vertex="1">
+          <mxGeometry height="55" width="175" x="1275" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="failure" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C00000;strokeWidth=2;fontSize=14;fontStyle=1;fontFamily=Times New Roman;" value="POTENCJALNY PUNKT AWARII — Payment Service nie odpowiada. Checkout pokazuje stan oczekujący, zachowuje koszyk i sprawdza wynik przed ponowieniem płatności." vertex="1">
+          <mxGeometry height="75" width="810" x="420" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="ec" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4C78A8;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="cart" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edb" edge="1" parent="1" source="order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#D6B656;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="maindb" value="odczyt / zapis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei" edge="1" parent="1" source="order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="inventory" value="SYNC: sprawdź stan / zarezerwuj">
+          <mxGeometry relative="1" x="-0.0189" y="-17" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eidb" edge="1" parent="1" source="inventory" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#70AD47;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="invdb" value="odczyt / zapis">
+          <mxGeometry relative="1" x="-0.0588" y="13" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ep" edge="1" parent="1" source="cart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#C65911;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="payment" value="SYNC: autoryzuj i zwróć wynik">
+          <mxGeometry relative="1" x="0.1542" y="13" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="epdb" edge="1" parent="1" source="payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#C65911;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="paydb" value="zapis płatności">
+          <mxGeometry relative="1" x="0.0556" y="18" as="geometry">
+            <mxPoint x="-3" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eg" edge="1" parent="1" source="payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#C65911;fontSize=12;dashed=0;fontFamily=Times New Roman;fontStyle=1" target="gateway" value="HTTPS">
+          <mxGeometry relative="1" x="0.0588" y="28" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eq" edge="1" parent="1" source="order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8064A2;fontSize=12;dashed=1;fontFamily=Times New Roman;fontStyle=1" target="queue" value="ASYNC: OrderCreated">
+          <mxGeometry relative="1" x="-0.1041" y="13" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ef" edge="1" parent="1" source="queue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8064A2;fontSize=12;dashed=1;fontFamily=Times New Roman;fontStyle=1" target="fulfill" value="ASYNC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ee" edge="1" parent="1" source="queue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8064A2;fontSize=12;dashed=1;fontFamily=Times New Roman;fontStyle=1" target="email" value="ASYNC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
