@@ -8,3 +8,8 @@ media/cache/
 whoosh_index/
 .venv/
 venv/
+
+# Kopie zapasowe i konfiguracja lokalna
+*.bak
+.env
+.env.*
