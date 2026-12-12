@@ -109,6 +109,7 @@ TEMPLATES = [
     'oscar.apps.checkout.context_processors.checkout',
     'oscar.apps.communication.notifications.context_processors.notifications',
     'oscar.core.context_processors.metadata',
+    'mini_shop.context_processors.delivery_progress',
 ],
         },
     },
