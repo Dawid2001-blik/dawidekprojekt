@@ -32,6 +32,7 @@ CSRF_TRUSTED_ORIGINS = ["https://ec26dlesniak.pythonanywhere.com"]
 # Application definition
 
 INSTALLED_APPS = [
+    "loyalty.apps.LoyaltyConfig",
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',

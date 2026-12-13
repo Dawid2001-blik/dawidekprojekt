@@ -1,0 +1,16 @@
+{% extends "oscar/layout.html" %}
+
+{% block title %}Program lojalnościowy | {{ block.super }}{% endblock %}
+{% block headertext %}Program lojalnościowy{% endblock %}
+
+{% block content %}
+<p>Twoje saldo: <strong>{{ loyalty.points }} pkt</strong></p>
+<h2>Historia punktów</h2>
+<ul>
+{% for tx in history %}
+    <li>Zamówienie {{ tx.order_number }}: +{{ tx.points }} pkt</li>
+{% empty %}
+    <li>Brak historii punktów.</li>
+{% endfor %}
+</ul>
+{% endblock %}
