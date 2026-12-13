@@ -1,0 +1,352 @@
+[
+{
+    "model": "catalogue.productclass",
+    "pk": 1,
+    "fields": {
+        "name": "Laptop",
+        "slug": "laptop",
+        "requires_shipping": true,
+        "track_stock": true,
+        "options": []
+    }
+},
+{
+    "model": "catalogue.productattribute",
+    "pk": 1,
+    "fields": {
+        "product_class": 1,
+        "name": "Producent",
+        "code": "manufacturer",
+        "type": "text",
+        "option_group": null,
+        "required": false
+    }
+},
+{
+    "model": "catalogue.productattribute",
+    "pk": 2,
+    "fields": {
+        "product_class": 1,
+        "name": "Model",
+        "code": "model",
+        "type": "text",
+        "option_group": null,
+        "required": false
+    }
+},
+{
+    "model": "catalogue.productattribute",
+    "pk": 3,
+    "fields": {
+        "product_class": 1,
+        "name": "Okres gwarancji",
+        "code": "warranty",
+        "type": "text",
+        "option_group": null,
+        "required": false
+    }
+},
+{
+    "model": "catalogue.productattribute",
+    "pk": 4,
+    "fields": {
+        "product_class": 1,
+        "name": "Kraj produkcji",
+        "code": "country_of_origin",
+        "type": "text",
+        "option_group": null,
+        "required": false
+    }
+},
+{
+    "model": "catalogue.productattribute",
+    "pk": 5,
+    "fields": {
+        "product_class": 1,
+        "name": "Pamięć RAM",
+        "code": "ram",
+        "type": "text",
+        "option_group": null,
+        "required": false
+    }
+},
+{
+    "model": "catalogue.product",
+    "pk": 1,
+    "fields": {
+        "structure": "standalone",
+        "is_public": true,
+        "upc": "",
+        "parent": null,
+        "title": "Laptop Lenovo ThinkBook",
+        "slug": "laptop-lenovo-thinkbook",
+        "description": "",
+        "meta_title": null,
+        "meta_description": "",
+        "priority": 0,
+        "product_class": 1,
+        "rating": null,
+        "date_created": "2026-10-18T06:53:28.323Z",
+        "date_updated": "2026-11-29T07:59:02.616Z",
+        "is_discountable": true,
+        "code": null,
+        "product_options": []
+    }
+},
+{
+    "model": "catalogue.product",
+    "pk": 2,
+    "fields": {
+        "structure": "standalone",
+        "is_public": true,
+        "upc": "",
+        "parent": null,
+        "title": "Laptop Dell Inspiron 15",
+        "slug": "laptop-dell-inspiron-15",
+        "description": "",
+        "meta_title": null,
+        "meta_description": "",
+        "priority": 0,
+        "product_class": 1,
+        "rating": null,
+        "date_created": "2026-10-18T07:07:08.888Z",
+        "date_updated": "2026-11-29T07:58:48.908Z",
+        "is_discountable": true,
+        "code": null,
+        "product_options": []
+    }
+},
+{
+    "model": "catalogue.product",
+    "pk": 3,
+    "fields": {
+        "structure": "standalone",
+        "is_public": true,
+        "upc": "IMAX",
+        "parent": null,
+        "title": "Laptop Testing MAX",
+        "slug": "laptop-testing-max",
+        "description": "<p>Produkt utworzony na potrzeby testów laboratoryjnyych</p>",
+        "meta_title": null,
+        "meta_description": "",
+        "priority": 0,
+        "product_class": 1,
+        "rating": null,
+        "date_created": "2026-11-29T07:55:24.624Z",
+        "date_updated": "2026-11-29T07:55:24.624Z",
+        "is_discountable": true,
+        "code": null,
+        "product_options": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 1,
+    "fields": {
+        "attribute": 1,
+        "product": 2,
+        "value_text": "Dell",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 2,
+    "fields": {
+        "attribute": 2,
+        "product": 2,
+        "value_text": "Inspiron 15",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 3,
+    "fields": {
+        "attribute": 3,
+        "product": 2,
+        "value_text": "24 miesiące",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 4,
+    "fields": {
+        "attribute": 1,
+        "product": 1,
+        "value_text": "Lenovo",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 5,
+    "fields": {
+        "attribute": 2,
+        "product": 1,
+        "value_text": "ThinkBook",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 6,
+    "fields": {
+        "attribute": 3,
+        "product": 1,
+        "value_text": "24 miesiące",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 7,
+    "fields": {
+        "attribute": 4,
+        "product": 1,
+        "value_text": "Polska",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 8,
+    "fields": {
+        "attribute": 4,
+        "product": 2,
+        "value_text": "Polska",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 9,
+    "fields": {
+        "attribute": 5,
+        "product": 2,
+        "value_text": "8 GB",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+},
+{
+    "model": "catalogue.productattributevalue",
+    "pk": 10,
+    "fields": {
+        "attribute": 5,
+        "product": 1,
+        "value_text": "16 GB",
+        "value_integer": null,
+        "value_boolean": null,
+        "value_float": null,
+        "value_richtext": null,
+        "value_date": null,
+        "value_datetime": null,
+        "value_option": null,
+        "value_file": "",
+        "value_image": "",
+        "entity_content_type": null,
+        "entity_object_id": null,
+        "value_multi_option": []
+    }
+}
+]

@@ -1,0 +1,736 @@
+[
+{
+  "model": "catalogue.productclass",
+  "pk": 1,
+  "fields": {
+    "name": "Laptop",
+    "slug": "laptop",
+    "requires_shipping": true,
+    "track_stock": true,
+    "options": []
+  }
+},
+{
+  "model": "catalogue.productclass",
+  "pk": 2,
+  "fields": {
+    "name": "Rowery",
+    "slug": "rowery",
+    "requires_shipping": true,
+    "track_stock": true,
+    "options": []
+  }
+},
+{
+  "model": "catalogue.productclass",
+  "pk": 3,
+  "fields": {
+    "name": "Materace",
+    "slug": "materace",
+    "requires_shipping": true,
+    "track_stock": true,
+    "options": []
+  }
+},
+{
+  "model": "catalogue.category",
+  "pk": 1,
+  "fields": {
+    "path": "0001",
+    "depth": 1,
+    "numchild": 0,
+    "name": "Laptopy",
+    "code": "",
+    "description": "",
+    "long_description": "",
+    "meta_title": null,
+    "meta_description": "",
+    "image": "",
+    "slug": "laptopy",
+    "exclude_from_menu": false,
+    "is_public": true,
+    "ancestors_are_public": true
+  }
+},
+{
+  "model": "catalogue.category",
+  "pk": 2,
+  "fields": {
+    "path": "0002",
+    "depth": 1,
+    "numchild": 0,
+    "name": "Rowery",
+    "code": "",
+    "description": "",
+    "long_description": "",
+    "meta_title": null,
+    "meta_description": null,
+    "image": "",
+    "slug": "rowery",
+    "exclude_from_menu": false,
+    "is_public": true,
+    "ancestors_are_public": true
+  }
+},
+{
+  "model": "catalogue.category",
+  "pk": 3,
+  "fields": {
+    "path": "0003",
+    "depth": 1,
+    "numchild": 0,
+    "name": "Materace",
+    "code": "",
+    "description": "",
+    "long_description": "",
+    "meta_title": null,
+    "meta_description": null,
+    "image": "",
+    "slug": "materace",
+    "exclude_from_menu": false,
+    "is_public": true,
+    "ancestors_are_public": true
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "category": 1
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "category": 1
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 3,
+  "fields": {
+    "product": 3,
+    "category": 1
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 4,
+  "fields": {
+    "product": 4,
+    "category": 2
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 5,
+  "fields": {
+    "product": 5,
+    "category": 3
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 6,
+  "fields": {
+    "product": 6,
+    "category": 3
+  }
+},
+{
+  "model": "catalogue.productcategory",
+  "pk": 7,
+  "fields": {
+    "product": 7,
+    "category": 3
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 1,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "",
+    "parent": null,
+    "title": "Laptop Lenovo ThinkBook",
+    "slug": "laptop-lenovo-thinkbook",
+    "description": "",
+    "meta_title": null,
+    "meta_description": "",
+    "priority": 0,
+    "product_class": 1,
+    "rating": null,
+    "date_created": "2026-10-18T06:53:28.323Z",
+    "date_updated": "2026-11-29T07:59:02.616Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 2,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "",
+    "parent": null,
+    "title": "Laptop Dell Inspiron 15",
+    "slug": "laptop-dell-inspiron-15",
+    "description": "",
+    "meta_title": null,
+    "meta_description": "",
+    "priority": 0,
+    "product_class": 1,
+    "rating": null,
+    "date_created": "2026-10-18T07:07:08.888Z",
+    "date_updated": "2026-11-29T09:21:40.509Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 3,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "IMAX",
+    "parent": null,
+    "title": "Laptop Testing MAX",
+    "slug": "laptop-testing-max",
+    "description": "<p>Produkt utworzony na potrzeby testów laboratoryjnyych</p>",
+    "meta_title": null,
+    "meta_description": "",
+    "priority": 0,
+    "product_class": 1,
+    "rating": null,
+    "date_created": "2026-11-29T07:55:24.624Z",
+    "date_updated": "2026-11-29T07:55:24.624Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 4,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "ROWER150",
+    "parent": null,
+    "title": "Rower miejski City Bike",
+    "slug": "rower-miejski-city-bike",
+    "description": "Rower miejski do codziennej jazdy. Wygodne siodelko, solidna rama i kola 28 cali.",
+    "meta_title": null,
+    "meta_description": null,
+    "priority": 0,
+    "product_class": 2,
+    "rating": null,
+    "date_created": "2026-12-12T08:36:05.401Z",
+    "date_updated": "2026-12-12T08:36:05.401Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 5,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "MAT001",
+    "parent": null,
+    "title": "Materac piankowy Comfort 90x200",
+    "slug": "materac-piankowy-comfort-90x200",
+    "description": "Wygodny materac piankowy o wymiarach 90x200 cm.",
+    "meta_title": null,
+    "meta_description": null,
+    "priority": 0,
+    "product_class": 3,
+    "rating": null,
+    "date_created": "2026-12-12T08:50:56.398Z",
+    "date_updated": "2026-12-12T08:50:56.398Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 6,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "MAT002",
+    "parent": null,
+    "title": "Materac sprężynowy Relax 140x200",
+    "slug": "materac-sprezynowy-relax-140x200",
+    "description": "Materac sprężynowy zapewniający komfort podczas snu.",
+    "meta_title": null,
+    "meta_description": null,
+    "priority": 0,
+    "product_class": 3,
+    "rating": null,
+    "date_created": "2026-12-12T08:50:56.927Z",
+    "date_updated": "2026-12-12T08:50:56.927Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 7,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "MAT003",
+    "parent": null,
+    "title": "Materac ortopedyczny Premium 160x200",
+    "slug": "materac-ortopedyczny-premium-160x200",
+    "description": "Materac o wymiarach 160x200 cm, zapewniający stabilne podparcie.",
+    "meta_title": null,
+    "meta_description": null,
+    "priority": 0,
+    "product_class": 3,
+    "rating": null,
+    "date_created": "2026-12-12T08:50:57.236Z",
+    "date_updated": "2026-12-12T08:50:57.236Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "catalogue.productattribute",
+  "pk": 1,
+  "fields": {
+    "product_class": 1,
+    "name": "Producent",
+    "code": "manufacturer",
+    "type": "text",
+    "option_group": null,
+    "required": false
+  }
+},
+{
+  "model": "catalogue.productattribute",
+  "pk": 2,
+  "fields": {
+    "product_class": 1,
+    "name": "Model",
+    "code": "model",
+    "type": "text",
+    "option_group": null,
+    "required": false
+  }
+},
+{
+  "model": "catalogue.productattribute",
+  "pk": 3,
+  "fields": {
+    "product_class": 1,
+    "name": "Okres gwarancji",
+    "code": "warranty",
+    "type": "text",
+    "option_group": null,
+    "required": false
+  }
+},
+{
+  "model": "catalogue.productattribute",
+  "pk": 4,
+  "fields": {
+    "product_class": 1,
+    "name": "Kraj produkcji",
+    "code": "country_of_origin",
+    "type": "text",
+    "option_group": null,
+    "required": false
+  }
+},
+{
+  "model": "catalogue.productattribute",
+  "pk": 5,
+  "fields": {
+    "product_class": 1,
+    "name": "Pamięć RAM",
+    "code": "ram",
+    "type": "text",
+    "option_group": null,
+    "required": false
+  }
+},
+{
+  "model": "catalogue.productattribute",
+  "pk": 6,
+  "fields": {
+    "product_class": 1,
+    "name": "Zaliczenie",
+    "code": "zaliczenie",
+    "type": "text",
+    "option_group": null,
+    "required": false
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 1,
+  "fields": {
+    "attribute": 1,
+    "product": 2,
+    "value_text": "Dell",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 2,
+  "fields": {
+    "attribute": 2,
+    "product": 2,
+    "value_text": "Inspiron 15",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 3,
+  "fields": {
+    "attribute": 3,
+    "product": 2,
+    "value_text": "24 miesiące",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 4,
+  "fields": {
+    "attribute": 1,
+    "product": 1,
+    "value_text": "Lenovo",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 5,
+  "fields": {
+    "attribute": 2,
+    "product": 1,
+    "value_text": "ThinkBook",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 6,
+  "fields": {
+    "attribute": 3,
+    "product": 1,
+    "value_text": "24 miesiące",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 7,
+  "fields": {
+    "attribute": 4,
+    "product": 1,
+    "value_text": "Polska",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 8,
+  "fields": {
+    "attribute": 4,
+    "product": 2,
+    "value_text": "Polska",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 9,
+  "fields": {
+    "attribute": 5,
+    "product": 2,
+    "value_text": "16 GB",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 10,
+  "fields": {
+    "attribute": 5,
+    "product": 1,
+    "value_text": "16 GB",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "catalogue.productattributevalue",
+  "pk": 11,
+  "fields": {
+    "attribute": 6,
+    "product": 2,
+    "value_text": "TAK",
+    "value_integer": null,
+    "value_boolean": null,
+    "value_float": null,
+    "value_richtext": null,
+    "value_date": null,
+    "value_datetime": null,
+    "value_option": null,
+    "value_file": "",
+    "value_image": "",
+    "entity_content_type": null,
+    "entity_object_id": null,
+    "value_multi_option": []
+  }
+},
+{
+  "model": "partner.partner",
+  "pk": 1,
+  "fields": {
+    "code": "techshop",
+    "name": "TechShop",
+    "users": []
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "partner": 1,
+    "partner_sku": "THINKBOOK-001",
+    "price_currency": "PLN",
+    "price": "2999.00",
+    "num_in_stock": 10,
+    "num_allocated": 2,
+    "low_stock_threshold": null,
+    "date_created": "2026-10-18T06:54:42.008Z",
+    "date_updated": "2026-10-18T06:58:02.243Z"
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "partner": 1,
+    "partner_sku": "DELL-INSPIRON-001",
+    "price_currency": "PLN",
+    "price": "2499.00",
+    "num_in_stock": 5,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-10-18T07:08:10.040Z",
+    "date_updated": "2026-10-18T07:08:10.040Z"
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 3,
+  "fields": {
+    "product": 3,
+    "partner": 1,
+    "partner_sku": "TEST-003",
+    "price_currency": "PLN",
+    "price": "1999.00",
+    "num_in_stock": 1,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-11-29T07:55:25.841Z",
+    "date_updated": "2026-11-29T07:55:25.841Z"
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 4,
+  "fields": {
+    "product": 4,
+    "partner": 1,
+    "partner_sku": "CITY-BIKE-150",
+    "price_currency": "PLN",
+    "price": "150.00",
+    "num_in_stock": 20,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-12-12T08:36:05.832Z",
+    "date_updated": "2026-12-12T08:36:05.832Z"
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 5,
+  "fields": {
+    "product": 5,
+    "partner": 1,
+    "partner_sku": "MAT001",
+    "price_currency": "PLN",
+    "price": "300.00",
+    "num_in_stock": 15,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-12-12T08:50:56.918Z",
+    "date_updated": "2026-12-12T08:50:56.918Z"
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 6,
+  "fields": {
+    "product": 6,
+    "partner": 1,
+    "partner_sku": "MAT002",
+    "price_currency": "PLN",
+    "price": "300.00",
+    "num_in_stock": 10,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-12-12T08:50:57.233Z",
+    "date_updated": "2026-12-12T08:50:57.233Z"
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 7,
+  "fields": {
+    "product": 7,
+    "partner": 1,
+    "partner_sku": "MAT003",
+    "price_currency": "PLN",
+    "price": "300.00",
+    "num_in_stock": 8,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-12-12T08:50:57.525Z",
+    "date_updated": "2026-12-12T08:50:57.525Z"
+  }
+}
+]

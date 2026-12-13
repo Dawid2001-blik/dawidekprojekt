@@ -1,0 +1,61 @@
+[
+{
+  "model": "catalogue.productclass",
+  "pk": 4,
+  "fields": {
+    "name": "Produkty testowe LAB5",
+    "slug": "lab5-test",
+    "requires_shipping": false,
+    "track_stock": false,
+    "options": []
+  }
+},
+{
+  "model": "partner.partner",
+  "pk": 2,
+  "fields": {
+    "code": "lab5-test",
+    "name": "Dostawca testowy LAB5",
+    "users": []
+  }
+},
+{
+  "model": "catalogue.product",
+  "pk": 8,
+  "fields": {
+    "structure": "standalone",
+    "is_public": true,
+    "upc": "",
+    "parent": null,
+    "title": "Grzebień Armani",
+    "slug": "grzebien-armani",
+    "description": "",
+    "meta_title": null,
+    "meta_description": null,
+    "priority": 0,
+    "product_class": 4,
+    "rating": null,
+    "date_created": "2026-12-13T13:10:07.118Z",
+    "date_updated": "2026-12-13T13:10:07.118Z",
+    "is_discountable": true,
+    "code": null,
+    "product_options": []
+  }
+},
+{
+  "model": "partner.stockrecord",
+  "pk": 8,
+  "fields": {
+    "product": 8,
+    "partner": 2,
+    "partner_sku": "LAB5-GRZEBIEN-ARMANI",
+    "price_currency": "PLN",
+    "price": "125.00",
+    "num_in_stock": null,
+    "num_allocated": null,
+    "low_stock_threshold": null,
+    "date_created": "2026-12-13T13:10:07.558Z",
+    "date_updated": "2026-12-13T13:10:07.558Z"
+  }
+}
+]
